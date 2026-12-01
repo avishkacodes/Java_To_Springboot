@@ -1,13 +1,18 @@
 public class IsArmstrongNum {
     static void main() {
-            System.out.println(isArmstrongNum(1654));
+//            System.out.println(isArmstrongNum(1654));
+        printArmstrongNum(100, 500);
     }
 
     public static void printArmstrongNum(int lo, int hi)
     {
         for(int n=lo;n <=hi; n++)
         {
-
+            boolean res = isArmstrongNum(n);
+            if(res)
+            {
+                System.out.println(n);
+            }
         }
     }
 
@@ -31,7 +36,7 @@ public class IsArmstrongNum {
         while(n>0)
         {
             n=n/10;
-            n++;
+            cod++;
         }
         return cod;
     }
