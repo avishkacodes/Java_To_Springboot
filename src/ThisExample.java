@@ -16,7 +16,7 @@ public class ThisExample {
 
     static void main() {
 
-        ThisExample t =new ThisExample("Avishka", "Gaykar");
+        ThisExample t =new ThisExample("Aarush", "Gaykar");
 
     }
 }
