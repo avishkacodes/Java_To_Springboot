@@ -12,8 +12,16 @@ public class Admin extends User {
         System.out.println("You are Admin...You can Manage the Products");
     }
 
+    @Override
+    public void Dashboard()
+    {
+        super.Dashboard();
+        System.out.println("Admin Specialized Dashboard");
+    }
+
     static void main() {
         Admin ad = new Admin("Avishka", "1609");
         ad.login();
+        ad.Dashboard();
     }
 }
