@@ -22,12 +22,12 @@ class SavingAcc extends RBIGuidelines.BankAcc {
 
     void withdraw()
     {
-        System.out.println("Enter Old Amount:" + OldAmt);
+        System.out.println("Enter Old Amount:" + AccountBalance);
         System.out.println("Enter Withdrawl Amount:" + WithdrawlAmt);
 
-        NewAmt = OldAmt - WithdrawlAmt;
+        AccountBalance = AccountBalance - WithdrawlAmt;
 
-        System.out.println("New Balance: "+ NewAmt);
+        System.out.println("New Balance: "+ AccountBalance);
 
     }
 
