@@ -27,7 +27,7 @@ class SavingAcc extends RBIGuidelines.BankAcc {
         System.out.println("Enter Withdrawl Amount:" + Amount);
 
 
-        if(Amount<=AccountBalance)
+        if(Amount>=AccountBalance)
         {
             System.out.println("Insufficient Balance....Pleas Deposit the money first");
         }
@@ -40,6 +40,11 @@ class SavingAcc extends RBIGuidelines.BankAcc {
 
     }
 
+    static void main() {
+        SavingAcc sa = new SavingAcc("SH1234",120000);
+        sa.deposit(500);
+        sa.withdraw(133000);
+    }
 
 }
 

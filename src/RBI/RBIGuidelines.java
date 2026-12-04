@@ -3,8 +3,6 @@ package RBI;
 import java.util.Scanner;
 
 public class RBIGuidelines {
-
-
     private String AccountNumber;
     public int AccountBalance;
 
@@ -24,15 +22,9 @@ public class RBIGuidelines {
     }
 
     static void main() {
-        Scanner sc = new Scanner(System.in);
-
-        System.out.println("Entr Your Account Number : ");
-        String AccountNumber = sc.nextLine();
-
-        System.out.println("Enter Your Amount Balance :");
-        int AccountBalance = sc.nextInt();
-
 
     }
+
+
 }
 
