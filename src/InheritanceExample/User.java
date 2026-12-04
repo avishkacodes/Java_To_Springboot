@@ -18,4 +18,9 @@ public class User {
         System.out.println("Successfully Logged In..Welcome");
     }
 
+    public void Dashboard()
+    {
+        System.out.println(username + "'s Dashboard");
+    }
+
 }
