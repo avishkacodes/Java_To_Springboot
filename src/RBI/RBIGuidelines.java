@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class RBIGuidelines {
 
-    Scanner sc = new Scanner(System.in);
+
     private String AccountNumber;
     public int AccountBalance;
 
@@ -20,6 +20,18 @@ public class RBIGuidelines {
         abstract void deposit(int Amount);
 
         abstract void withdraw(int Amount);
+
+    }
+
+    static void main() {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Entr Your Account Number : ");
+        String AccountNumber = sc.nextLine();
+
+        System.out.println("Enter Your Amount Balance :");
+        int AccountBalance = sc.nextInt();
+
 
     }
 }

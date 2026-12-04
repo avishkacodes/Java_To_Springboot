@@ -7,29 +7,39 @@ class SavingAcc extends RBIGuidelines.BankAcc {
         super(AccountNumber, AccountBalance);
     }
 
-
-//    private int WithdrawlAmt, DepositAmt;
+    @Override
     void deposit(int Amount)
     {
-
-        System.out.println("Enter Old Amount:" + AccountBalance);
+//        System.out.println("Entr Your Account Number : ");
+//        System.out.println("Enter Old Amount:" + AccountBalance);
         System.out.println("Enter deposit Amount:" +Amount);
 
         AccountBalance = AccountBalance +Amount;
 
         System.out.println("New Balance: "+ AccountBalance);
     }
-
+    @Override
     void withdraw(int Amount)
     {
-        System.out.println("Enter Old Amount:" + AccountBalance);
+//        System.out.println("Enter Your Account Number : ");
+
+//        System.out.println("Enter Old Amount:" + AccountBalance);
         System.out.println("Enter Withdrawl Amount:" + Amount);
 
-        AccountBalance = AccountBalance - Amount;
+
+        if(Amount<=AccountBalance)
+        {
+            System.out.println("Insufficient Balance....Pleas Deposit the money first");
+        }
+        else
+        {
+            AccountBalance = AccountBalance - Amount;
+        }
 
         System.out.println("New Balance: "+ AccountBalance);
 
     }
+
 
 }
 
