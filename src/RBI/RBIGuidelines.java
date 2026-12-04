@@ -17,9 +17,9 @@ public class RBIGuidelines {
             this.AccountBalance = AccountBalance;
         }
 
-        abstract void deposit();
+        abstract void deposit(int Amount);
 
-        abstract void withdraw();
+        abstract void withdraw(int Amount);
 
     }
 }

@@ -8,27 +8,45 @@ class SavingAcc extends RBIGuidelines.BankAcc {
     }
 
 
-    private int WithdrawlAmt, DepositAmt;
-    void deposit()
+//    private int WithdrawlAmt, DepositAmt;
+    void deposit(int Amount)
     {
 
         System.out.println("Enter Old Amount:" + AccountBalance);
-        System.out.println("Enter deposit Amount:" + DepositAmt);
+        System.out.println("Enter deposit Amount:" +Amount);
 
-        AccountBalance = AccountBalance + DepositAmt;
+        AccountBalance = AccountBalance +Amount;
 
         System.out.println("New Balance: "+ AccountBalance);
     }
 
-    void withdraw()
+    void withdraw(int Amount)
     {
         System.out.println("Enter Old Amount:" + AccountBalance);
-        System.out.println("Enter Withdrawl Amount:" + WithdrawlAmt);
+        System.out.println("Enter Withdrawl Amount:" + Amount);
 
-        AccountBalance = AccountBalance - WithdrawlAmt;
+        AccountBalance = AccountBalance - Amount;
 
         System.out.println("New Balance: "+ AccountBalance);
 
     }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
