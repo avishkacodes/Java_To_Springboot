@@ -4,11 +4,17 @@
                      operation if tran B reads the DB table then the non committed with updation performed by tran A
                      is displayed check if it is correct or not.
 
+                     // IN SHORT:
+                     Reads another transactions data which is uncommitted(where tran A is rollbacked so this occurs)
+
 
 2. Non Repeatable Read Data : so Non Repeatable read data is when two transactions are running and both have started the
                             transaction and Trans I have a query to read data // perf some ops then again read the data and gets different DB table
                             because while this trans A operation query was running in between that Trans B Updated some values or deleted some values
                             and did commit; check if i went correct or not.
+
+                            // IN SHORT:
+                            Same row, Different values in a row.
 
 
 3.Phantom Read Data : 3. so phantom read problem is when two transactions a and b are running and a asks for the query
@@ -17,3 +23,4 @@
                      is correct or not.
 
                      // IN SHORT:
+                     Same Query, Different Set of Rows.
