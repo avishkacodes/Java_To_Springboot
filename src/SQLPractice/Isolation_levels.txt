@@ -1,0 +1,14 @@
+
+1. Dirty Read Data : So Dirty read data in DB is when two concurrent transactions are running and both started the
+                     transaction where tran A updates something and // some ops then rollbacks; and in between this
+                     operation if tran B reads the DB table then the non committed with updation performed by tran A
+                     is displayed check if it is correct or not.
+
+
+2. Non Repeatable Read Data : so Non Repeatable read data is when two transactions are running and both have started the
+                            transaction and Trans I have a query to read data // perf some ops then again read the data and gets different DB table
+                            because while this trans A operation query was running in between that Trans B Updated some values or deleted some values
+                            and did commit; check if i went correct or not.
+
+
+3.
