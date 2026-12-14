@@ -43,3 +43,13 @@ SOLUTIONS to this can be given by many DB's but here we will talk about MySQL..
 
 3. Repeatable Read : - In Repeatable Read neither the Dirty Read Data nor the Non Repeatable Read Data will occur,
                        only the Phantom Read Data will occur
+
+
+4. Serializable (Highest Isolation) : - In Serializable these all the problems will be solved.
+                                      - And it will behave like the Transactions are taking place one after the another
+                                        instead of Parallel
+
+
+
+
+## Pessimistic Locking : Isolation level - read committed, LOCK on the ROW
