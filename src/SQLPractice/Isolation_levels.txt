@@ -11,4 +11,9 @@
                             and did commit; check if i went correct or not.
 
 
-3.
+3.Phantom Read Data : 3. so phantom read problem is when two transactions a and b are running and a asks for the query
+                     where it gave 0 rows // doing some ops then again asks query where it gave 5 rows respec and B in
+                     does the ops between the trans A two queries the B does added the rows or data ...check if my concept
+                     is correct or not.
+
+                     // IN SHORT:
