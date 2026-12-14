@@ -1,3 +1,5 @@
+Q.   What is isolation?
+Ans. Isolation means that when 2 or more than 2 transactions run concurrently, then each transaction should behave if they ran alone.
 
 1. Dirty Read Data : So Dirty read data in DB is when two concurrent transactions are running and both started the
                      transaction where tran A updates something and // some ops then rollbacks; and in between this
@@ -24,3 +26,14 @@
 
                      // IN SHORT:
                      Same Query, Different Set of Rows.
+
+
+
+SOLUTIONS to this can be given by many DB's but here we will talk about MySQL..
+
+1. Read Uncommitted : - To say as bad as there is no isolation.
+                      - This means that there is no isolation and Dirty Read Data, Non Repeatable Read Data and
+                         Phantom Read Data.. any of these can occur.
+
+
+2. Read Committed : -
