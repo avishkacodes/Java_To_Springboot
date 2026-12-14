@@ -34,6 +34,12 @@ SOLUTIONS to this can be given by many DB's but here we will talk about MySQL..
 1. Read Uncommitted : - To say as bad as there is no isolation.
                       - This means that there is no isolation and Dirty Read Data, Non Repeatable Read Data and
                          Phantom Read Data.. any of these can occur.
+                      - This happen when only read happens and there is no write or update or delete operation.
 
 
-2. Read Committed : -
+2. Read Committed : - In Read Committed isolation level there is no Dirty Read Data. Rest all problems will take place.
+                    - we write query as :
+                        SET TRANSACTION ISOLATION LEVEL READ COMMITTED;
+
+3. Repeatable Read : - In Repeatable Read neither the Dirty Read Data nor the Non Repeatable Read Data will occur,
+                       only the Phantom Read Data will occur
