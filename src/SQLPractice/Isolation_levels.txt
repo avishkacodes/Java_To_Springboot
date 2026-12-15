@@ -66,3 +66,31 @@ SOLUTIONS to this can be given by many DB's but here we will talk about MySQL..
                         - we need to check it before committing any operation again, like we will read the DB and check
                           the version number : if the version number is same as to the beginning then commit, if not
                           so do not commit and ROLLBACK.
+
+
+### Distributed cache-based Lock:
+   Distributed cache-based locking is a mechanism in which we use a distributed cache like Redis to manage locks on shared
+resources across multiple application instances. When a user tries to access or update a particular resource, the application
+checks whether a lock already exists in Redis. If the lock is available, the user acquires it with a predefined TTL.
+If another user tries to access the same resource during that period, the application prevents or delays that operation.
+Once the operation completes, the lock is released. If the application crashes, the lock automatically expires after the TTL
+
+Consider this example:
+- User ID = 1
+- Airbnb ID = 10
+- Two users want to update or book the same Airbnb.
+We use Redis as a distributed cache to manage locks.
+Suppose User A wants to book Airbnb ID 10.
+1. The application checks Redis to see whether a lock already exists for Airbnb ID 10.
+2. If no lock exists, User A acquires the lock.
+3. Redis stores the lock with a unique key, for example, lock:airbnb:10.
+4. The lock has a TTL (Time To Live) of, say, 30 seconds.
+5. Meanwhile, User B tries to book the same Airbnb.
+6. The application checks Redis and finds that the lock is already acquired.
+7. User B is informed that the resource is currently being processed or is unavailable for booking.
+
+
+
+$ Pessimistic locking → Database locks.
+$ Optimistic locking → Version checking.
+$ Distributed locking → Redis locks across multiple application instances.
