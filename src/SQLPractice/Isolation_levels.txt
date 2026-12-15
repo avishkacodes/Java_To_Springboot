@@ -53,3 +53,16 @@ SOLUTIONS to this can be given by many DB's but here we will talk about MySQL..
 
 
 ## Pessimistic Locking : Isolation level - read committed, LOCK on the ROW
+                        -In Pessimistic locking it forms a DEADLOCK,
+                         Suppose there are two trans's:
+                         trans 1 : when trans A is sending money to trans B by 200 then from A it will -200 and in B it
+                                   will +200...Here the Lock is on A.
+                         trans 2: when trans B is sending money to trans A by 100 then from B it will -100 and from A it
+                                   will +100...Here the Lock is on B.
+                         THIS FORMS DEADLOCK IN PESSISMISTIC LOCKING
+
+## Optimistic Locking : - Here, we keep a Version Number and there is not lock on any row.
+                        - When we update a row with that the version number is updated by +1.
+                        - we need to check it before committing any operation again, like we will read the DB and check
+                          the version number : if the version number is same as to the beginning then commit, if not
+                          so do not commit and ROLLBACK.
