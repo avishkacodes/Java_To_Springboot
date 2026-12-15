@@ -1,3 +1,5 @@
+package L5;
+
 public class FunctionJava {
     static void main() {
         System.out.println("Hello Bot");

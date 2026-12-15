@@ -1,3 +1,5 @@
+package L5;
+
 public class Array {
     static void main() {
         int[] arr = new int[5];

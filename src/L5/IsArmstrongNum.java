@@ -1,3 +1,5 @@
+package L5;
+
 public class IsArmstrongNum {
     static void main() {
 //            System.out.println(isArmstrongNum(1654));
