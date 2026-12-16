@@ -1,0 +1,3 @@
+module(name = "backend_eng", version = "0.1.0")
+
+bazel_dep(name = "rules_java", version = "10.0.0")
